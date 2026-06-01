@@ -8,7 +8,7 @@ public class DemoTest {
 	public void demoTest()
 	{
 		System.out.println("KGF");
-		System.out.println("Nanna");
+		System.out.println("KGF2");
 	}
 
 }
